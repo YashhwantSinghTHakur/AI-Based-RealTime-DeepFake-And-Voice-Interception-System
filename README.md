@@ -1,5 +1,7 @@
 # AI-Based Real-Time Deepfake and Voice Detection System
 
+> **Team project proposal** · This repository contains design documentation only. The architecture, models and evaluation plan below describe proposed work. There is no runnable detector or verified benchmark here.
+
 > An AI-powered system designed to detect deepfake video content and synthetic or manipulated voice recordings in real time.
 
 ![Project Status](https://img.shields.io/badge/Status-Ongoing-yellow)
@@ -30,7 +32,7 @@ The main objectives of this project are:
 
 ---
 
-## ✨ Key Features
+## ✨ Planned Features
 
 ### 🎥 Deepfake Video Detection
 
@@ -141,49 +143,11 @@ AI-Based-RealTime-Deep-Fake-And-Voice-Detection-System/
 
 ---
 
-## ⚙️ Installation
+## Implementation status
 
-### 1. Clone the Repository
+No installation is required to review this proposal. Setup instructions will need an actual dependency manifest and entry point. The proposed directory tree above is a design sketch.
 
-```bash
-git clone <your-repository-url>
-```
-
-### 2. Navigate to the Project Directory
-
-```bash
-cd AI-Based-RealTime-Deep-Fake-And-Voice-Detection-System
-```
-
-### 3. Create a Virtual Environment
-
-```bash
-python -m venv venv
-```
-
-Activate the environment.
-
-**Windows:**
-
-```bash
-venv\Scripts\activate
-```
-
-**Linux/macOS:**
-
-```bash
-source venv/bin/activate
-```
-
-### 4. Install Dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
----
-
-## 🚀 Usage
+## Proposed usage
 
 The project is currently under development.
 
@@ -196,11 +160,7 @@ The planned workflow is:
 5. Analyze the model output.
 6. Display whether the content appears authentic or potentially manipulated.
 
-Example:
 
-```bash
-python main.py
-```
 
 ---
 
